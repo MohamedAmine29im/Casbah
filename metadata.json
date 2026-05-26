@@ -1,0 +1,6 @@
+{
+  "name": "Casbah Escape",
+  "description": "لعبة هروب من الغرف بطابع وثقافة جزائرية عريقة وألغاز ممتعة (Casbah Escape Room Game)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

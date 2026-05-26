@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Traditional Casbah Islamic Arch window silhouette (Gold) -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M54,22 C40,22 32,32 32,46 L32,80 L76,80 L76,46 C76,32 68,22 54,22 Z M54,27 C64,27 71,35 71,46 L71,75 L37,75 L37,46 C37,35 44,27 54,27 Z" />
+        
+    <!-- Antique Key & crescent star of Algiers at the center (Jasmine White) -->
+    <path
+        android:fillColor="#FDFCFA"
+        android:pathData="M54,36 C50.1,36 47,39.1 47,43 C47,45.8 48.6,48.2 51,49.3 L51,68 L57,68 L57,64 C57,63.4 57,63.4 54,63 L54,59 C54,58.4 54,58.4 57,58 L57,54 C57,53.4 57,53.4 54,53 L54,49.3 C56.4,48.2 58,45.8 58,43 C58,39.1 54.9,36 54,36 Z M54,39 C56.2,39 58,40.8 58,43 C58,45.2 56.2,47 54,47 C51.8,47 50,45.2 50,43 C50,40.8 51.8,39 54,39 Z" />
+</vector>
